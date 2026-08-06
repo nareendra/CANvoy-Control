@@ -1,0 +1,17 @@
+{
+  "enabled": true,
+  "display_name": "UML Software Team",
+  "message": "",
+  "expires_on": "",
+  "allowed_versions": ["3.2"],
+  "require_registered_user": false,
+  "features": {
+    "manual_uds": true,
+    "excel_testing": true,
+    "security_access": true,
+    "periodic_sender": true,
+    "flashing": false,
+    "export_results": true
+  },
+  "users": {}
+}
